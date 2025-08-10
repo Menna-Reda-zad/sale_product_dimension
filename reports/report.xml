@@ -1,0 +1,11 @@
+<odoo>
+    <data noupdate="1">
+        <report
+            id="report_sale_order_xlsx"
+            name="sale.order"
+            string="Sale Order Report"
+            report_type="xlsx"
+            file="sale_order"
+        />
+    </data>
+</odoo>
